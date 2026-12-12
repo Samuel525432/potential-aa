@@ -1,0 +1,5 @@
+doas wipefs -a /dev/sda
+doas sfdisk /dev/sda << 'EOF'
+label: dos
+type=b, bootable
+EOF
